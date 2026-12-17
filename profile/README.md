@@ -29,8 +29,8 @@
 
 - **Privacy by default.** Cookieless tracking with a focused collection boundary and respect for Do Not Track.
 - **From acquisition to outcomes.** Traffic sources, events, goals, funnels, ecommerce, campaigns, Search Console, and Web Vitals in one dashboard.
-- **AI visibility with evidence.** Separate AI crawler activity, AI referrals, and chatbot outcomes. Explore aggregate evidence with Ask AI or approved read-only MCP tools.
-- **Control over your data.** Self-host the MIT-licensed application with embedded DuckDB, keep data in your chosen region, and export it in open formats.
+- **AI visibility with evidence.** Compare crawler requests, referrals and chatbot outcomes. Optional [DataForSEO checks](https://hitkeep.com/guides/integrations/dataforseo/) show citations in ChatGPT and Google AI Overviews at a separate cost.
+- **Control over your data.** Self-host with embedded DuckDB, export reports or move selected sites between HitKeep installations.
 
 ### Get started
 
@@ -41,17 +41,17 @@
 | Explore the product | [Documentation](https://hitkeep.com/guides/introduction/) |
 | Build with HitKeep | [Source code and contributor guide](https://github.com/HitKeep/hitkeep/blob/main/CONTRIBUTING.md) |
 
-On supported macOS and Linux systems, you can install with Homebrew:
+Install with [Homebrew](https://hitkeep.com/guides/installation/homebrew/) on Apple Silicon Macs or supported Linux systems. On Linux you can also use [Nix or the NixOS service](https://hitkeep.com/guides/installation/#nix-and-nixos).
 
 ```sh
 brew install HitKeep/hitkeep/hitkeep
 ```
 
-### Built in the open
+### Contributing
 
-The [HitKeep application](https://github.com/HitKeep/hitkeep) is our main repository. You can also find the [Homebrew tap](https://github.com/HitKeep/homebrew-hitkeep) and the [EmDash](https://github.com/HitKeep/hitkeep-emdash) and [TYPO3](https://github.com/HitKeep/hitkeep-typo3) integration sources here. See each integration's README for its current release and compatibility status.
+Start with [HitKeep](https://github.com/HitKeep/hitkeep) or explore the [analytics skills](https://github.com/HitKeep/skills), [Cloudflare Worker](https://github.com/HitKeep/hitkeep-cloudflare-worker), [Homebrew tap](https://github.com/HitKeep/homebrew-hitkeep), [EmDash](https://github.com/HitKeep/hitkeep-emdash) and [TYPO3](https://github.com/HitKeep/hitkeep-typo3) integrations.
 
-Have an idea or a reproducible bug? [Open an issue](https://github.com/HitKeep/hitkeep/issues). For security reports, follow the [security policy](https://github.com/HitKeep/hitkeep/security/policy).
+[Contributions with AI agents are welcome](https://github.com/HitKeep/.github/blob/main/CONTRIBUTING.md). Have an idea or a reproducible bug? [Open an issue](https://github.com/HitKeep/hitkeep/issues). For security reports, follow the [security policy](https://github.com/HitKeep/hitkeep/security/policy).
 
 ### Support independent analytics
 
