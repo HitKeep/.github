@@ -6,4 +6,4 @@ Start with the repository’s README and any local contributor instructions. Che
 
 Keep each pull request focused. Review the full diff, run the checks that cover your change and report the result. Point out any behavior you could not verify. Include a documentation update or explain what readers will need to know.
 
-Use fictional data in examples, logs and screenshots. Keep credentials, private URLs and customer information out of issues and pull requests. Report vulnerabilities privately through the repository’s security policy or the [HitKeep security policy](https://github.com/HitKeep/hitkeep/security/policy).
+Use fictional data in examples, logs and screenshots. Keep credentials, private URLs and customer information out of issues and pull requests. Report vulnerabilities privately through the affected repository’s security policy or the [organization’s private reporting instructions](https://github.com/HitKeep/.github/blob/main/SECURITY.md).

@@ -51,7 +51,7 @@ brew install HitKeep/hitkeep/hitkeep
 
 Start with [HitKeep](https://github.com/HitKeep/hitkeep) or explore the [analytics skills](https://github.com/HitKeep/skills), [Cloudflare Worker](https://github.com/HitKeep/hitkeep-cloudflare-worker), [Homebrew tap](https://github.com/HitKeep/homebrew-hitkeep), [EmDash](https://github.com/HitKeep/hitkeep-emdash) and [TYPO3](https://github.com/HitKeep/hitkeep-typo3) integrations.
 
-[Contributions with AI agents are welcome](https://github.com/HitKeep/.github/blob/main/CONTRIBUTING.md). Have an idea or a reproducible bug? [Open an issue](https://github.com/HitKeep/hitkeep/issues). For security reports, follow the [security policy](https://github.com/HitKeep/hitkeep/security/policy).
+[Contributions with AI agents are welcome](https://github.com/HitKeep/.github/blob/main/CONTRIBUTING.md). Have an idea or a reproducible bug? [Open an issue](https://github.com/HitKeep/hitkeep/issues). For security reports, follow the [private reporting instructions](https://github.com/HitKeep/.github/blob/main/SECURITY.md).
 
 ### Support independent analytics
 
